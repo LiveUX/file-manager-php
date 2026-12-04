@@ -1,0 +1,48 @@
+{
+    "name": "liveux/file-manager-php",
+    "description": "Zero-dependency Pure PHP 8.3+ framework-agnostic File Manager & Digital Asset Manager (DAM) — works standalone via SAPI or via PSR-7/14/16 in Laravel, Slim, Mezzio, CodeIgniter 4, WordPress & custom PHP apps, with optional League Flysystem (S3, R2, GCS, Supabase, MinIO, SFTP), 9 themes, 6 SVG icon sets, and 12 languages (RTL).",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://github.com/LiveUX/file-manager-php",
+    "keywords": [
+        "php",
+        "file-manager",
+        "media-manager",
+        "dam",
+        "framework-agnostic",
+        "psr-7",
+        "psr-14",
+        "psr-16",
+        "flysystem",
+        "s3",
+        "r2",
+        "rtl",
+        "tailwind",
+        "bootstrap"
+    ],
+    "require": {
+        "php": ">=8.3",
+        "ext-fileinfo": "*",
+        "ext-mbstring": "*"
+    },
+    "suggest": {
+        "league/flysystem": "Optional cloud & remote storage bridge (AWS S3, Cloudflare R2, GCS, Supabase, MinIO, SFTP)",
+        "psr/http-message": "Optional PSR-7 ServerRequest/Response interoperability (Slim, Mezzio, Laravel, Spiral)",
+        "psr/http-server-handler": "Optional PSR-15 RequestHandlerInterface adapter",
+        "psr/event-dispatcher": "Optional PSR-14 EventDispatcher interoperability",
+        "psr/simple-cache": "Optional PSR-16 SimpleCache interoperability",
+        "ext-gd": "Recommended for fast automatic WebP/JPEG thumbnail generation",
+        "ext-imagick": "Alternative high-quality thumbnail driver",
+        "ext-zip": "Recommended for multi-file ZIP archive downloads",
+        "ext-intl": "Recommended for full Unicode NFKC path normalization"
+    },
+    "autoload": {
+        "psr-4": {
+            "LiveUX\\FileManager\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    },
+    "minimum-stability": "stable"
+}
